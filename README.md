@@ -1,2 +1,3 @@
-# DesiRasoi
-Desi Rasoi Hindi Recipes Android App
+# Desi Rasoi Android
+Android Studio project. Open this folder, install Android SDK 35 and use JDK 17 / Gradle 8.9. Build > Build APK(s), or run `gradle assembleDebug`. APK output: app/build/outputs/apk/debug/app-debug.apk.
+Alternatively upload the project contents including .github to a GitHub repository and run the Build Android APK workflow. Download its artifact and extract the APK. Debug signing is for testing only; use your own release signing key for distribution. No Android build or device test was possible in the creation environment. The app bundles the 100 existing recipe pages; recipe text is not independently verified. WhatsApp sharing opens an external app/browser and requires connectivity.
